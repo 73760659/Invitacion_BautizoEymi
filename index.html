@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Invitación de Bautizo</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="invitation">
+
+    <!-- PRIMERA PÁGINA -->
+    <section class="first-page">
+
+<div class="butterflies-scene">
+
+  <div class="shape-container butterfly-container bc1">
+    <div class="shape butterfly">
+      <svg viewBox="0 0 120 100" aria-hidden="true">
+        <g class="butterfly__wing butterfly__wing--left">
+          <path d="M58 48 C30 5, 2 18, 14 48 C25 78, 48 72, 58 52 Z"></path>
+          <path class="wing-detail" d="M50 46 C34 30, 24 31, 22 48 C26 60, 40 60, 50 50 Z"></path>
+        </g>
+
+        <g class="butterfly__wing butterfly__wing--right">
+          <path d="M62 48 C90 5, 118 18, 106 48 C95 78, 72 72, 62 52 Z"></path>
+          <path class="wing-detail" d="M70 46 C86 30, 96 31, 98 48 C94 60, 80 60, 70 50 Z"></path>
+        </g>
+
+        <g class="butterfly__body">
+          <path d="M57 44 C57 35, 63 35, 63 44 L63 73 C63 82, 57 82, 57 73 Z"></path>
+          <path d="M58 39 C48 29, 43 22, 41 16"></path>
+          <path d="M62 39 C72 29, 77 22, 79 16"></path>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="shape-container butterfly-container bc2">
+    <div class="shape butterfly">
+      <svg viewBox="0 0 120 100" aria-hidden="true">
+        <g class="butterfly__wing butterfly__wing--left">
+          <path d="M58 48 C30 5, 2 18, 14 48 C25 78, 48 72, 58 52 Z"></path>
+          <path class="wing-detail" d="M50 46 C34 30, 24 31, 22 48 C26 60, 40 60, 50 50 Z"></path>
+        </g>
+
+        <g class="butterfly__wing butterfly__wing--right">
+          <path d="M62 48 C90 5, 118 18, 106 48 C95 78, 72 72, 62 52 Z"></path>
+          <path class="wing-detail" d="M70 46 C86 30, 96 31, 98 48 C94 60, 80 60, 70 50 Z"></path>
+        </g>
+
+        <g class="butterfly__body">
+          <path d="M57 44 C57 35, 63 35, 63 44 L63 73 C63 82, 57 82, 57 73 Z"></path>
+          <path d="M58 39 C48 29, 43 22, 41 16"></path>
+          <path d="M62 39 C72 29, 77 22, 79 16"></path>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="shape-container butterfly-container bc3">
+    <div class="shape butterfly">
+      <svg viewBox="0 0 120 100" aria-hidden="true">
+        <g class="butterfly__wing butterfly__wing--left">
+          <path d="M58 48 C30 5, 2 18, 14 48 C25 78, 48 72, 58 52 Z"></path>
+          <path class="wing-detail" d="M50 46 C34 30, 24 31, 22 48 C26 60, 40 60, 50 50 Z"></path>
+        </g>
+
+        <g class="butterfly__wing butterfly__wing--right">
+          <path d="M62 48 C90 5, 118 18, 106 48 C95 78, 72 72, 62 52 Z"></path>
+          <path class="wing-detail" d="M70 46 C86 30, 96 31, 98 48 C94 60, 80 60, 70 50 Z"></path>
+        </g>
+
+        <g class="butterfly__body">
+          <path d="M57 44 C57 35, 63 35, 63 44 L63 73 C63 82, 57 82, 57 73 Z"></path>
+          <path d="M58 39 C48 29, 43 22, 41 16"></path>
+          <path d="M62 39 C72 29, 77 22, 79 16"></path>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <span class="butterfly-sparkle bs1">✦</span>
+  <span class="butterfly-sparkle bs2">✧</span>
+  <span class="butterfly-sparkle bs3">✦</span>
+  <span class="butterfly-sparkle bs4">✧</span>
+
+</div>
+      <div class="first-page-content">
+        <p class="small-text">Te invito a celebrar</p>
+
+        <h1>Mi Bautizo</h1>
+
+        <h2>
+          Eymi Solange<br>
+          Macavilca Ávila
+        </h2>
+      </div>
+
+    </section>
+
+    <!-- SEGUNDA PÁGINA: CARRUSEL DE FOTOS -->
+    <section class="photo-section" id="fotos">
+<div class="photo-petals-layer" id="photoPetalsLayer"></div>
+      <div class="photo-header">
+        <p>Nuestros momentos</p>
+        <h2>Fotos de Eymi</h2>
+        <span>Un pequeño recuerdo de nuestra bebé</span>
+      </div>
+
+      <div class="carousel">
+
+        <button class="carousel-btn prev-btn" id="prevPhoto" aria-label="Foto anterior">
+          ‹
+        </button>
+
+        <div class="carousel-window">
+          <div class="carousel-track" id="carouselTrack">
+
+            <div class="photo-slide">
+              <img src="img/bb-1.jpg" alt="Foto de Eymi 1">
+            </div>
+
+            <div class="photo-slide">
+              <img src="img/bb-2.jpg" alt="Foto de Eymi 2">
+            </div>
+
+            <div class="photo-slide">
+              <img src="img/bb-3.jpg" alt="Foto de Eymi 3">
+            </div>
+
+            <div class="photo-slide">
+              <img src="img/bb-4.jpg" alt="Foto de Eymi 4">
+            </div>
+
+          </div>
+        </div>
+
+        <button class="carousel-btn next-btn" id="nextPhoto" aria-label="Siguiente foto">
+          ›
+        </button>
+
+      </div>
+
+      <div class="carousel-dots" id="carouselDots">
+        <button class="dot active" aria-label="Foto 1"></button>
+        <button class="dot" aria-label="Foto 2"></button>
+        <button class="dot" aria-label="Foto 3"></button>
+        <button class="dot" aria-label="Foto 4"></button>
+      </div>
+
+    </section>
+
+    <!-- TERCERA PÁGINA: MIS PADRES -->
+    <section class="parents-section" id="padres">
+<div class="gold-hearts-layer" id="goldHeartsLayer"></div>
+      <div class="parents-content">
+
+        <div class="parents-text">
+          <p class="section-small">Con amor y alegría</p>
+
+          <h2>Mis Padres</h2>
+
+          <div class="parents-names">
+            <p>Angie Abigail Ávila Aguilar</p>
+            <span>&</span>
+            <p>Anthony Liam Macavilca Paucar</p>
+          </div>
+
+          <p class="parents-message">
+            Gracias por acompañarnos en este momento tan especial,
+            donde nuestra pequeña recibe la bendición de Dios.
+          </p>
+        </div>
+        <div class="parents-blessing-card" id="parentsBlessingCard">
+
+</div>
+
+        <div class="family-photo">
+          <img src="img/familia.jpg" alt="Foto familiar de Eymi con sus padres">
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CUARTA PÁGINA: MADRINAS -->
+    <section class="godmothers-section" id="madrinas">
+
+      <div class="godmothers-content">
+
+        <p class="section-small">Con mucho cariño</p>
+
+        <h2>Mis Madrinas</h2>
+
+        <div class="godmothers-card">
+          <p>Cielo Torres</p>
+          <span>&</span>
+          <p>Jhoselin X</p>
+        </div>
+
+        <p class="godmothers-message">
+          Gracias por acompañarme y ser parte de este día tan especial,
+          lleno de fe, amor y bendiciones.
+        </p>
+
+      </div>
+
+    </section>
+
+ <section class="date-countdown-section" id="fecha">
+  <div class="date-card">
+
+    <p class="date-label">RESERVA LA FECHA</p>
+    <h2 class="date-title">El gran día</h2>
+
+    <!-- CALENDARIO -->
+    <div class="calendar-box">
+      <div class="calendar-top-decoration">
+        <span class="line"></span>
+        <span class="heart">♥</span>
+        <span class="line"></span>
+      </div>
+
+      <div class="calendar-header">
+        <span id="calendarMonth">SEPTIEMBRE</span>
+        <span id="calendarYear">2026</span>
+      </div>
+
+      <div class="calendar-weekdays">
+        <span>Dom</span>
+        <span>Lun</span>
+        <span>Mar</span>
+        <span>Mié</span>
+        <span>Jue</span>
+        <span>Vie</span>
+        <span>Sáb</span>
+      </div>
+
+      <div class="calendar-days" id="calendarDays"></div>
+
+      <div class="calendar-bottom-decoration">
+        <span class="line"></span>
+        <span class="heart">♥</span>
+        <span class="line"></span>
+      </div>
+    </div>
+
+    <!-- TEXTO DEL EVENTO -->
+    <div class="event-info">
+      <p class="event-small">Será el día</p>
+      <h3 class="event-date">Sábado 5 de Septiembre</h3>
+      <p class="event-time">11:00 a.m.</p>
+    </div>
+
+    <!-- CUENTA REGRESIVA TIPO RELOJ -->
+    <div class="countdown-clock-wrapper">
+      <p class="countdown-title">Faltan</p>
+
+      <div class="countdown-clock">
+        <div class="time-block">
+          <span id="days">00</span>
+          <small>DÍAS</small>
+        </div>
+
+        <div class="clock-separator">:</div>
+
+        <div class="time-block">
+          <span id="hours">00</span>
+          <small>HORAS</small>
+        </div>
+
+        <div class="clock-separator">:</div>
+
+        <div class="time-block">
+          <span id="minutes">00</span>
+          <small>MINUTOS</small>
+        </div>
+
+        <div class="clock-separator">:</div>
+
+        <div class="time-block">
+          <span id="seconds">00</span>
+          <small>SEGUNDOS</small>
+        </div>
+      </div>
+    </div>
+
+    <p class="countdown-footer">
+      Para celebrar el bautizo de Eymi Solange
+    </p>
+  </div>
+</section>
+
+    <!-- SEXTA PÁGINA: LUGAR -->
+    <section class="place-section" id="lugar">
+
+      <div class="place-content">
+
+        <p class="section-small">Te esperamos en</p>
+
+        <h2>Lugar de la Celebración</h2>
+
+        <div class="place-grid">
+
+          <!-- MISA -->
+          <div class="place-card">
+            <h3>Misa</h3>
+
+            <p class="place-name">Parroquia San José</p>
+
+            <p class="place-address">
+              Jr. ejemplo 123, Huanta, Ayacucho
+            </p>
+
+            <button 
+              class="map-btn show-map-btn"
+              data-target="mapMisa">
+              Ver mapa de la misa
+            </button>
+
+            <div class="map-box hidden-map" id="mapMisa">
+              <iframe
+                data-src="https://www.google.com/maps?q=Parroquia%20San%20Jos%C3%A9%2C%20Huanta%2C%20Ayacucho&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- CEREMONIA -->
+          <div class="place-card">
+            <h3>Ceremonia</h3>
+
+            <p class="place-name">Salón de Recepción</p>
+
+            <p class="place-address">
+              Av. ejemplo 456, Huanta, Ayacucho
+            </p>
+
+            <button 
+              class="map-btn show-map-btn"
+              data-target="mapCeremonia">
+              Ver mapa de la ceremonia
+            </button>
+
+            <div class="map-box hidden-map" id="mapCeremonia">
+              <iframe
+                data-src="https://www.google.com/maps?q=Huanta%2C%20Ayacucho%2C%20Per%C3%BA&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SÉPTIMA PÁGINA: CONFIRMAR ASISTENCIA -->
+    <section class="confirm-section" id="confirmar">
+
+      <div class="confirm-content">
+
+        <p class="section-small">Confirma tu asistencia</p>
+
+        <h2>¿Nos acompañas?</h2>
+
+        <p class="confirm-message">
+          Tu confirmación nos ayudará a organizarnos mejor para compartir este día tan especial
+          con mucho cariño y alegría.
+        </p>
+
+        <a
+          class="confirm-btn"
+          href="https://wa.me/51929185192?text=Hola%2C%20confirmo%20mi%20asistencia%20al%20bautizo%20de%20Eymi%20Solange."
+          target="_blank"
+          rel="noopener noreferrer">
+          Confirmar asistencia por WhatsApp
+        </a>
+
+      </div>
+
+    </section>
+
+<!-- FLECHAS DE NAVEGACIÓN -->
+<div class="scroll-controls" id="scrollControls">
+  <button class="nav-arrow nav-arrow-up" id="scrollUpBtn" aria-label="Subir">
+    <span class="arrow-heart">♡</span>
+    <span class="arrow-icon">↑</span>
+  </button>
+
+  <button class="nav-arrow nav-arrow-down" id="scrollDownBtn" aria-label="Bajar">
+    <span class="arrow-heart">♡</span>
+    <span class="arrow-icon">↓</span>
+  </button>
+</div>
+    <!-- CORTINA INICIAL -->
+    <section class="curtain" id="curtain">
+
+      <div class="curtain-panel curtain-left"></div>
+
+      <div class="curtain-panel curtain-right"></div>
+
+      <button class="wax-seal" id="openBtn" aria-label="Abrir invitación">
+        <span class="seal-icon">✦</span>
+        <span class="seal-title">Bautizo</span>
+        <span class="seal-small">Abrir</span>
+      </button>
+
+
+
+    </section>
+
+    <!-- Contenedor de pétalos (creado por JS) -->
+    <div id="petals" class="petals" aria-hidden="true"></div>
+
+    <!-- Reproductor de fondo y control -->
+    <audio id="bgMusic" src="img/music.mp3" loop preload="none"></audio>
+    <button id="musicBtn" class="music-btn" aria-label="Reproducir música">♪</button>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
